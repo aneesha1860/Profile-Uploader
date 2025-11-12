@@ -1,0 +1,58 @@
+.app-container 
+{
+  max-width: 500px;
+  margin: 50px auto;
+  padding: 20px;
+  border: 2px solid #ddd;
+  border-radius: 10px;
+  font-family: Arial, sans-serif;
+}
+
+h1 
+{
+  text-align: center;
+  color: #333;
+  font-size: 22px;
+}
+
+.form-group 
+{
+  margin-bottom: 15px;
+}
+
+label 
+{
+  display: block;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+input[type="text"],
+input[type="file"] 
+{
+  width: 80%;
+  padding: 8px;
+}
+
+button 
+{
+  width: 20%;
+  padding: 10px;
+  background-color: #0077ff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover 
+{
+  background-color: #005fd1;
+}
+
+.error-text 
+{
+  color: red;
+  font-size: 0.9rem;
+  margin-top: -10px;
+}
